@@ -1,7 +1,7 @@
 {
   "name": "code-review-ocr",
   "_note": "Alibaba OpenCodeReview (alibaba/open-code-review, `ocr review`) as a protocol: see README.md.",
-  "min_engine_version": "21.2.0",
+  "min_engine_version": "22.0.0",
   "max_depth": 6,
   "inputs": {
     "type": "object",
