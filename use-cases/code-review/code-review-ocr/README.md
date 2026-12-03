@@ -8,7 +8,7 @@ planning, the review rounds, the review filter, re-location) are agent nodes tha
 OCR's own conversations, rendered word for word. It posts the review as OCR's GitHub Action
 does: inline comments under one sticky summary comment.
 
-**Engine floor:** `min_engine_version` 22.1.0 · **Upstream:** alibaba/open-code-review
+**Engine floor:** `min_engine_version` 23.0.0 · **Upstream:** alibaba/open-code-review
 `d4f568f` (v1.14.4), vendored under its Apache-2.0 license
 ([`workflows/ocr/upstream/UPSTREAM.md`](workflows/ocr/upstream/UPSTREAM.md))
 
